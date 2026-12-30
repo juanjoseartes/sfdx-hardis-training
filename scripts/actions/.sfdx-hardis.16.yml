@@ -1,0 +1,9 @@
+commandsPostDeploy:
+  - id: 1c3126c1-f299-4385-ae2f-43c408ba8e7f
+    label: Load handover items reference data
+    type: data
+    command: ""
+    parameters:
+      sfdmuProject: HeliosHandoverItem
+    runOnlyOnceByOrg: true
+    context: process-deployment-only
