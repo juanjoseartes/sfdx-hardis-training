@@ -4,8 +4,10 @@ productionBranch: main
 orgAuthenticationMode: secretsOnly
 availableTargetBranches:
   - integration
+  - preprod
 availableTargetBranchesLabels:
   - The shared integration org, where every contributor merges
+  - The preprod org, where hotfixes merges
 branchPrefixChoices:
   - value: features
     title: "Feature: a new capability or an improvement"
